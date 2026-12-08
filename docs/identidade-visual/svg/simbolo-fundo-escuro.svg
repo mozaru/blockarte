@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>BlockMarte — símbolo para fundo escuro</title><rect width="512" height="512" rx="112" fill="#ffffff"/><svg x="56" y="56" width="400" height="400" viewBox="38.80 45.30 946.40 946.40">
+  <title>Mars brick-breaker game icon</title>
+  <rect width="1024" height="1024" fill="#FFFFFF" />
+  <g id="bricks">
+    <rect x="57" y="233" width="287" height="193" rx="51" fill="#1F2937" />
+    <path d="M411 233H528L498 284L539 324L512 360V409L548 362L582 325L547 280L581 233H613C641 233 664 256 664 284V375C664 403 641 426 613 426H411C383 426 360 403 360 375V284C360 256 383 233 411 233Z" fill="#C2410C" />
+    <rect x="680" y="233" width="287" height="193" rx="51" fill="#1F2937" />
+  </g>
+  <g id="impact" fill="#C2410C">
+    <path d="M486 72H538C547 72 553 80 551 88L520 184C518 193 507 193 505 184L474 88C471 80 477 72 486 72Z" />
+    <path d="M405 122C411 116 419 118 423 125L456 186C460 194 454 201 446 196L383 161C376 157 375 150 381 144Z" />
+    <path d="M603 122C607 117 614 117 620 122L644 144C650 150 648 157 642 161L579 196C571 201 564 194 569 186Z" />
+  </g>
+  <path id="bounce-trail" d="M78 596C184 610 279 699 330 828C357 748 402 675 461 623" fill="none" stroke="#C2410C" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" />
+  <g id="ball">
+    <circle cx="526" cy="544" r="89" fill="#1F2937" />
+    <path d="M541 491C560 497 574 511 579 530" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" />
+  </g>
+  <g id="mars">
+    <circle cx="812" cy="672" r="153" fill="#C2410C" />
+    <circle cx="863" cy="612" r="54" fill="#FFFFFF" />
+    <circle cx="735" cy="709" r="23" fill="#FFFFFF" />
+    <circle cx="791" cy="760" r="16" fill="#FFFFFF" />
+  </g>
+  <rect id="paddle" x="129" y="849" width="601" height="116" rx="58" fill="#1F2937" />
+</svg></svg>
